@@ -1,0 +1,6 @@
+cff-version: 1.2.0
+message: "Please cite this research archive and the commit you used."
+title: "Boundary coupling and conditional response in non-Hermitian chains"
+authors:
+  - name: concorde-blade
+repository-code: "https://github.com/concorde-blade/non-hermitian-bulk-boundary"
